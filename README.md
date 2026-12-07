@@ -11,7 +11,7 @@ Lot's More Blocks!
 
 | Key       | Value         |
 | --------- |---------------|
-| namespace | `moreblocks`  |
+| namespace | `lpsm_mb`     |
 | slug      | `more-blocks` |
 
 ## Loaders

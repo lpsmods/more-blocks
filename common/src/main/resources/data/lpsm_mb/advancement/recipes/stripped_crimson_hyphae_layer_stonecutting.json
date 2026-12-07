@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:stripped_crimson_hyphae_layer_stonecutting"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_stripped_crimson_hyphae": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:stripped_crimson_hyphae"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_stripped_crimson_hyphae"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:stripped_crimson_hyphae_layer_stonecutting"
+        ]
+    },
+    "sends_telemetry_event": false
+}

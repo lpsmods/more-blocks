@@ -1,0 +1,6 @@
+{
+    "parent": "lpsm_mb:block/layer_all_height14",
+    "textures": {
+        "all": "minecraft:block/gray_concrete"
+    }
+}

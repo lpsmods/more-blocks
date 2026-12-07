@@ -1,0 +1,12 @@
+{
+    "parent": "lpsm_mb:block/layer_height4",
+    "textures": {
+        "particle": "#all",
+        "bottom": "#all",
+        "top": "#all",
+        "north": "#all",
+        "east": "#all",
+        "south": "#all",
+        "west": "#all"
+    }
+}

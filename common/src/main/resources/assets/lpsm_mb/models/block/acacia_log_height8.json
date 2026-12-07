@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height8",
+    "textures": {
+        "side": "minecraft:block/acacia_log",
+        "end": "minecraft:block/acacia_log_top"
+    }
+}

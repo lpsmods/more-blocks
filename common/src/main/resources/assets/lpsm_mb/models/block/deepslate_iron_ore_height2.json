@@ -1,0 +1,6 @@
+{
+    "parent": "lpsm_mb:block/layer_all_height2",
+    "textures": {
+        "all": "minecraft:block/deepslate_iron_ore"
+    }
+}

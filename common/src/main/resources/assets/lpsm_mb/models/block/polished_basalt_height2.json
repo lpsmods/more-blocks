@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height2",
+    "textures": {
+        "side": "minecraft:block/polished_basalt_side",
+        "end": "minecraft:block/polished_basalt_top"
+    }
+}

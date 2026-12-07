@@ -1,0 +1,6 @@
+{
+    "parent": "lpsm_mb:block/layer_leaves_height6",
+    "textures": {
+        "all": "minecraft:block/jungle_leaves"
+    }
+}

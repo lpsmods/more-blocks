@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:deepslate_tile_layer_stonecutting"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_deepslate_tiles": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:deepslate_tiles"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_deepslate_tiles"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:deepslate_tile_layer_stonecutting"
+        ]
+    },
+    "sends_telemetry_event": false
+}

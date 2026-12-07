@@ -1,0 +1,8 @@
+{
+    "parent": "lpsm_mb:block/layer_bottom_top_height6",
+    "textures": {
+        "side": "minecraft:block/dirt_path_side",
+        "top": "minecraft:block/dirt_path_top",
+        "bottom": "minecraft:block/dirt"
+    }
+}

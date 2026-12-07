@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height6",
+    "textures": {
+        "side": "minecraft:block/hay_block_side",
+        "end": "minecraft:block/hay_block_top"
+    }
+}

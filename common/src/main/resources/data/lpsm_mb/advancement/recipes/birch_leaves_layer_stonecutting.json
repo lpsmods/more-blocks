@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:birch_leaves_layer_stonecutting"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_birch_leaves": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:birch_leaves"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_birch_leaves"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:birch_leaves_layer_stonecutting"
+        ]
+    },
+    "sends_telemetry_event": false
+}

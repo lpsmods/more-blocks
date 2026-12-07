@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:clay_block_layer_stonecutting"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_clay": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:clay"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_clay"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:clay_block_layer_stonecutting"
+        ]
+    },
+    "sends_telemetry_event": false
+}

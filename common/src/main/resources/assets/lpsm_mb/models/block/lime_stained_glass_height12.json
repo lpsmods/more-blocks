@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height12",
+    "textures": {
+        "end": "minecraft:block/lime_stained_glass",
+        "side": "lpsm_mb:block/lime_stained_glass_height12"
+    }
+}

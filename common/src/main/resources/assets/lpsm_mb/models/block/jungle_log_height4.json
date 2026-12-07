@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height4",
+    "textures": {
+        "side": "minecraft:block/jungle_log",
+        "end": "minecraft:block/jungle_log_top"
+    }
+}

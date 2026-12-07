@@ -1,0 +1,6 @@
+{
+    "parent": "lpsm_mb:block/layer_leaves_height8",
+    "textures": {
+        "all": "minecraft:block/acacia_leaves"
+    }
+}

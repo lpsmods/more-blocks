@@ -1,0 +1,6 @@
+{
+    "parent": "lpsm_mb:block/layer_all_height6",
+    "textures": {
+        "all": "minecraft:block/amethyst_block"
+    }
+}

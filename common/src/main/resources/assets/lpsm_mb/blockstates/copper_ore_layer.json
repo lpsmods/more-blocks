@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "layers=1": {
+      "model": "lpsm_mb:block/copper_ore_height2"
+    },
+    "layers=2": {
+      "model": "lpsm_mb:block/copper_ore_height4"
+    },
+    "layers=3": {
+      "model": "lpsm_mb:block/copper_ore_height6"
+    },
+    "layers=4": {
+      "model": "lpsm_mb:block/copper_ore_height8"
+    },
+    "layers=5": {
+      "model": "lpsm_mb:block/copper_ore_height10"
+    },
+    "layers=6": {
+      "model": "lpsm_mb:block/copper_ore_height12"
+    },
+    "layers=7": {
+      "model": "lpsm_mb:block/copper_ore_height14"
+    },
+    "layers=8": {
+      "model": "minecraft:block/copper_ore"
+    }
+  }
+}

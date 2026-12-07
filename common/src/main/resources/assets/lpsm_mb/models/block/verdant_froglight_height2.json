@@ -1,0 +1,7 @@
+{
+    "parent": "lpsm_mb:block/layer_column_height2",
+    "textures": {
+        "side": "minecraft:block/verdant_froglight_side",
+        "end": "minecraft:block/verdant_froglight_top"
+    }
+}

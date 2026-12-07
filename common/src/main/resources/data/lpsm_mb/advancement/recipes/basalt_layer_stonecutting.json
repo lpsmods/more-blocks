@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:basalt_layer_stonecutting"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_basalt": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:basalt"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_basalt"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:basalt_layer_stonecutting"
+        ]
+    },
+    "sends_telemetry_event": false
+}

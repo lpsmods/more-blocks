@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "count": 8,
+    "ingredient": {
+        "id": "minecraft:acacia_planks"
+    },
+    "result": "lpsm_mb:acacia_layer"
+}

@@ -1,0 +1,35 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "lpsm_mb:bamboo_block_layer_stonecutter"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_bamboo_block": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:bamboo_block"
+                        ]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_bamboo_block"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "lpsm_mb:bamboo_block_layer_stonecutter"
+        ]
+    },
+    "sends_telemetry_event": false
+}
