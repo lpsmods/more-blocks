@@ -1,5 +1,4 @@
 import {
-  Block,
   emitJson,
   Item,
   item,
@@ -239,6 +238,24 @@ const WOOD_TYPES = [
   "spruce",
 ];
 
+const LEAF_TYPES = [
+  "acacia",
+  "birch",
+  "cherry",
+  "dark_oak",
+  "jungle",
+  "mangrove",
+  "oak",
+  "pale_oak",
+  "red_poplar",
+  "orange_poplar",
+  "yellow_poplar",
+  "azalea",
+  "flowering_azalea",
+  "spruce",
+];
+const VARIANTS = ["layer", "stairs", "slab", "vertical_slab"];
+
 function includesAny(value: string, names: string[]): boolean {
   return names.some((name) => value.includes(name));
 }
@@ -454,13 +471,12 @@ function writeFuelItem(name: string, identifier: string, duration: number, itemG
     .menuCategory("construction", itemGroup)
     .build();
   addPlacer(content, identifier);
-  writeJson(path.join(ITEMS_PATH, "blocks", `${name}.json`), content);
+  writeJson(path.join(ITEMS_PATH, "fuel", `${name}.json`), content);
 }
 
 function buildFuelItems(): void {
-  const variants = ["layer", "stairs", "slab", "vertical_slab"];
   for (const wood of WOOD_TYPES) {
-    for (const variant of variants) {
+    for (const variant of VARIANTS) {
       const duration = 20 / 1.5; // Smelts ~1.5 items
       const itemGroup = getItemGroup(variant);
       // Log
@@ -489,8 +505,59 @@ function buildFuelItems(): void {
   }
 }
 
-// TODO: Build composable items
-function buildComposableItems(): void {}
+function writeCompostableItem(name: string, identifier: string, composting_chance: number, itemGroup?: string): void {
+  let content = item(identifier)
+    .displayName(`tile.${identifier}.name`)
+    .menuCategory("construction", itemGroup)
+    .component("minecraft:compostable", { composting_chance })
+    .build();
+  addPlacer(content, identifier);
+  writeJson(path.join(ITEMS_PATH, "compostable", `${name}.json`), content);
+}
+
+function buildComposableItems(): void {
+  // Misc
+  const blocks30 = ["grass_block", "mangrove_root"];
+  for (const block of blocks30) {
+    for (const variant of VARIANTS) {
+      const name = `${block}_${variant}`;
+      const id = `${PROJECT_ID}:${name}`;
+      writeCompostableItem(name, id, 30, getItemGroup(variant));
+    }
+  }
+  const blocks65 = ["moss_block", "pale_moss_block", "mushroom_stem", "melon_block", "pumpkin", "shroomlight"];
+  for (const block of blocks65) {
+    for (const variant of VARIANTS) {
+      const name = `${block}_${variant}`;
+      const id = `${PROJECT_ID}:${name}`;
+      writeCompostableItem(name, id, 65, getItemGroup(variant));
+    }
+  }
+  const blocks85 = [
+    "hay_block",
+    "red_mushroom_block",
+    "brown_mushroom_block",
+    "nether_wart_block",
+    "warped_wart_block",
+  ];
+  for (const block of blocks85) {
+    for (const variant of VARIANTS) {
+      const name = `${block}_${variant}`;
+      const id = `${PROJECT_ID}:${name}`;
+      writeCompostableItem(name, id, 85, getItemGroup(variant));
+    }
+  }
+
+  // Leaves
+  for (const LEAF of LEAF_TYPES) {
+    for (const variant of VARIANTS) {
+      const name = `${LEAF}_leaves_${variant}`;
+      const id = `${PROJECT_ID}:${name}`;
+      const chance = LEAF == "flowering_azalea" ? 50 : 30;
+      writeCompostableItem(name, id, chance, getItemGroup(variant));
+    }
+  }
+}
 
 export function buildPacks(behaviorPackPath: string, resourcePackPath: string): void {
   BP = path.resolve(behaviorPackPath);

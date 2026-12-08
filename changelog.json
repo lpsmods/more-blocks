@@ -1,13 +1,13 @@
 {
   "2.1.0": {
     "title": "2.1.0",
-    "date": "2026-00-00",
+    "date": "2026-12-08",
     "author": "legopitstop",
     "categories": [
       {
         "title": "General",
         "list": [
-          "Updated for Minecraft 26.50",
+          "Updated for Minecraft 26.70",
           "Requires Assets+ 2.0.3",
           "Concrete stairs and slabs will now migrate to vanilla blocks.",
           "All wood and log blocks can be used as fuel."
@@ -16,6 +16,30 @@
       {
         "title": "New",
         "list": [
+          "Brittle Ice Stairs",
+          "Calcite Pillar Stairs",
+          "Chiseled Packed Ice Stairs",
+          "Chiseled Soulshale Stairs",
+          "Brittle Ice Slab",
+          "Calcite Pillar Slab",
+          "Chiseled Packed Ice Slab",
+          "Chiseled Soulshale Slab",
+          "Chiseled Soulshale Layer",
+          "Brittle Ice Layer",
+          "Packed Ice Brick Layer",
+          "Snow Brick Layer",
+          "Chiseled Packed Ice Layer",
+          "Polished Calcite Brick Layer",
+          "Calcite Pillar Layer",
+          "Polished Calcite Layer",
+          "Chiseled Soulshale Vertical Slab",
+          "Brittle Ice Vertical Slab",
+          "Packed Ice Brick Vertical Slab",
+          "Snow Brick Vertical Slab",
+          "Chiseled Packed Ice Vertical Slab",
+          "Polished Calcite Brick Vertical Slab",
+          "Calcite Pillar Vertical Slab",
+          "Polished Calcite Vertical Slab",
           "Poplar Vertical Slab",
           "Poplar Layer",
           "Poplar Log Stairs",
@@ -47,6 +71,10 @@
           "Yellow Poplar Leaves Vertical Slab",
           "Yellow Poplar Leaves Layer"
         ]
+      },
+      {
+        "title": "Removed",
+        "list": ["Calcite Slab", "Calcite Stairs"]
       }
     ]
   },

@@ -12,7 +12,8 @@ import {
   VerticalSlabComponent,
   TntBlockComponent,
 } from "@lpsmods/mc-utils";
-import { makeId } from "./utils";
+import { makeId } from "../utils";
+import { BlockDataFixerUpperComponent } from "./data_fixer_upper";
 
 export function registerBlockComponents(registry: BlockComponentRegistry): void {
   registry.registerCustomComponent(makeId("tnt"), new TntBlockComponent());
@@ -27,4 +28,6 @@ export function registerBlockComponents(registry: BlockComponentRegistry): void 
   registry.registerCustomComponent(makeId("slab"), new SlabComponent());
   registry.registerCustomComponent(makeId("vertical_slab"), new VerticalSlabComponent());
   registry.registerCustomComponent(makeId("height"), new HeightComponent());
+
+  registry.registerCustomComponent(BlockDataFixerUpperComponent.componentId, new BlockDataFixerUpperComponent());
 }

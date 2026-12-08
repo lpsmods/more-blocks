@@ -56,7 +56,10 @@
       "lpsm_mb:slab": {
         "double_state": "lpsm_mb:double"
       },
-      "lpsm_mb:concrete_powder": {},
+      
+      "lpsm_mb:concrete_powder": {
+        "block": "minecraft:blue_concrete_slab"
+      },
       "lpsm_mb:falling_block": {
         "entity": "lpsm_mb:falling_block"
       }

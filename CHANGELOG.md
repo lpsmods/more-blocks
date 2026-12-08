@@ -4,17 +4,41 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.0] - 2026-00-00
+## [2.1.0] - 2026-12-08
 
 ### Changed
 
-- Updated for Minecraft 26.50
+- Updated for Minecraft 26.70
 - Requires Assets+ 2.0.3
 - Concrete stairs and slabs will now migrate to vanilla blocks.
 - All wood and log blocks can be used as fuel.
 
 ### Added
 
+- Brittle Ice Stairs
+- Calcite Pillar Stairs
+- Chiseled Packed Ice Stairs
+- Chiseled Soulshale Stairs
+- Brittle Ice Slab
+- Calcite Pillar Slab
+- Chiseled Packed Ice Slab
+- Chiseled Soulshale Slab
+- Chiseled Soulshale Layer
+- Brittle Ice Layer
+- Packed Ice Brick Layer
+- Snow Brick Layer
+- Chiseled Packed Ice Layer
+- Polished Calcite Brick Layer
+- Calcite Pillar Layer
+- Polished Calcite Layer
+- Chiseled Soulshale Vertical Slab
+- Brittle Ice Vertical Slab
+- Packed Ice Brick Vertical Slab
+- Snow Brick Vertical Slab
+- Chiseled Packed Ice Vertical Slab
+- Polished Calcite Brick Vertical Slab
+- Calcite Pillar Vertical Slab
+- Polished Calcite Vertical Slab
 - Poplar Vertical Slab
 - Poplar Layer
 - Poplar Log Stairs
@@ -45,6 +69,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Yellow Poplar Leaves Slab
 - Yellow Poplar Leaves Vertical Slab
 - Yellow Poplar Leaves Layer
+
+### Removed
+
+- Calcite Slab
+- Calcite Stairs
 
 ## [2.0.0] - 2026-07-21
 

@@ -81,7 +81,13 @@
       }
     },
     "components": {
-      "lpsm_mb:data_fixer_upper": {},
+      "minecraft:tick": {
+        "interval_range": [0, 0],
+        "looping": true
+      },
+      "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:light_gray_wool_stairs"
+      },
       "minecraft:light_dampening": 0,
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 0.8
@@ -113,7 +119,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='north'&&q.block_state('minecraft:vertical_half')=='bottom'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [0, -90, 0]
           },
@@ -131,7 +143,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='south'&&q.block_state('minecraft:vertical_half')=='bottom'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [0, 90, 0]
           },
@@ -149,7 +167,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='east'&&q.block_state('minecraft:vertical_half')=='bottom'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [0, 180, 0]
           },
@@ -167,7 +191,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='west'&&q.block_state('minecraft:vertical_half')=='bottom'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [0, 0, 0]
           },
@@ -185,7 +215,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='north'&&q.block_state('minecraft:vertical_half')=='top'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [180, -90, 0]
           },
@@ -203,7 +239,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='south'&&q.block_state('minecraft:vertical_half')=='top'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [180, 90, 0]
           },
@@ -221,7 +263,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='east'&&q.block_state('minecraft:vertical_half')=='top'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [180, 180, 0]
           },
@@ -239,7 +287,13 @@
       {
         "condition": "q.block_state('minecraft:cardinal_direction')=='west'&&q.block_state('minecraft:vertical_half')=='top'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:transformation": {
             "rotation": [180, 0, 0]
           },
@@ -257,7 +311,13 @@
       {
         "condition": "q.block_state('minecraft:corner')=='none'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:collision_box": [
             {
               "origin": [-8, 0, -8],
@@ -273,7 +333,13 @@
       {
         "condition": "q.block_state('minecraft:corner')=='inner_right'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:collision_box": [
             {
               "origin": [-8, 0, -8],
@@ -293,7 +359,13 @@
       {
         "condition": "q.block_state('minecraft:corner')=='outer_right'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:collision_box": [
             {
               "origin": [-8, 0, -8],
@@ -309,7 +381,13 @@
       {
         "condition": "q.block_state('minecraft:corner')=='inner_left'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:collision_box": [
             {
               "origin": [-8, 0, -8],
@@ -329,7 +407,13 @@
       {
         "condition": "q.block_state('minecraft:corner')=='outer_left'",
         "components": {
-          "lpsm_mb:data_fixer_upper": {},
+          "minecraft:tick": {
+            "interval_range": [0, 0],
+            "looping": true
+          },
+          "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:_stairs"
+      },
           "minecraft:collision_box": [
             {
               "origin": [-8, 0, -8],

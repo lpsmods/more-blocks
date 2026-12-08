@@ -110,7 +110,10 @@
       "minecraft:support": {
         "shape": "stair"
       },
-      "lpsm_mb:concrete_powder": {},
+      
+      "lpsm_mb:concrete_powder": {
+        "block": "minecraft:lime_concrete_stairs"
+      },
       "lpsm_mb:falling_block": {
         "entity": "lpsm_mb:falling_block",
         "y_rotation_offset": 90

@@ -81,7 +81,13 @@
       }
     },
     "components": {
-      "lpsm_mb:data_fixer_upper": {},
+      "minecraft:tick": {
+        "interval_range": [0, 0],
+        "looping": true
+      },
+      "lpsm_mb:data_fixer_upper": {
+        "identifier": "minecraft:black_wool_stairs"
+      },
       "minecraft:light_dampening": 0,
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 0.8

@@ -2,7 +2,7 @@
   "format_version": "1.26.50",
   "minecraft:block": {
     "description": {
-      "identifier": "lpsm_mb:pale_moss_layer",
+      "identifier": "lpsm_mb:snow_brick_layer",
       "states": {
         "lpsm_mb:layers": [1, 2, 3, 4, 5, 6, 7, 8]
       },
@@ -17,9 +17,6 @@
       }
     },
     "components": {
-      "minecraft:sound": {
-        "sound": "moss_block"
-      },
       "minecraft:light_dampening": 0,
       "minecraft:liquid_detection": {
         "detection_rules": [
@@ -51,7 +48,7 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "minecraft:pale_moss_block"
+          "texture": "minecraft:snow_bricks"
         }
       },
       "lpsm_mb:height": {
@@ -79,7 +76,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==1",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer1.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer1.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 2, 16]
@@ -93,7 +90,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==2",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer2.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer2.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 4, 16]
@@ -107,7 +104,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==3",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer3.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer3.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 6, 16]
@@ -121,7 +118,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==4",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer4.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer4.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 8, 16]
@@ -135,7 +132,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==5",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer5.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer5.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 10, 16]
@@ -149,7 +146,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==6",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer6.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer6.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 12, 16]
@@ -163,7 +160,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==7",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer7.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer7.json",
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
             "size": [16, 14, 16]
@@ -177,7 +174,7 @@
       {
         "condition": "q.block_state('lpsm_mb:layers')==8",
         "components": {
-          "minecraft:loot": "loot_tables/lpsm/mb/blocks/pale_moss_layer8.json",
+          "minecraft:loot": "loot_tables/lpsm/mb/blocks/snow_brick_layer8.json",
           "minecraft:liquid_detection": {
             "detection_rules": [
               {
