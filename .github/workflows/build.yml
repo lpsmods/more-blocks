@@ -62,5 +62,6 @@ jobs:
           file_path: "dist/packages/more_blocks-${{ steps.package.outputs.version }}.mcaddon"
           game_endpoint: "minecraft-bedrock"
           game_versions: "Minecraft ${{ steps.package.outputs.MINECRAFT_VERSION }}"
+          display_name: "More Blocks ${{ steps.package.outputs.version }}"
           project_id: "931802"
           token: "${{ secrets.CURSEFORGE_API_TOKEN }}"
